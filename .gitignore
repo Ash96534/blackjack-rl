@@ -67,10 +67,5 @@ venv.bak/
 .DS_Store
 Thumbs.db
 
-# Project outputs
-results/models/*.pkl
-results/plots/*.png
-results/*.json
-
 # macOS
 .DS_Store
