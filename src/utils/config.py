@@ -15,8 +15,6 @@ BLACKJACK_CONFIG = {
     "natural_pays": 1.5,      # Payout for natural blackjack (3:2)
     "dealer_hits_soft_17": False,  # Dealer stands on soft 17
     "num_decks": 1,           # Single deck (reshuffled each hand)
-    "min_bet": 1,
-    "max_bet": 10,
 }
 
 # Training config

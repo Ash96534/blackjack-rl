@@ -1,44 +1,44 @@
 [
   {
     "agent":"dqn",
-    "win_rate":0.43035,
-    "draw_rate":0.0881,
-    "loss_rate":0.48155,
-    "mean_reward":-0.029045
+    "win_rate":0.43161,
+    "draw_rate":0.08623,
+    "loss_rate":0.48216,
+    "mean_reward":-0.02804
   },
   {
     "agent":"q_learning",
-    "win_rate":0.42663,
-    "draw_rate":0.08847,
-    "loss_rate":0.4849,
-    "mean_reward":-0.03596
+    "win_rate":0.42669,
+    "draw_rate":0.0885,
+    "loss_rate":0.48481,
+    "mean_reward":-0.035805
   },
   {
     "agent":"sarsa",
-    "win_rate":0.42325,
-    "draw_rate":0.0898,
-    "loss_rate":0.48695,
-    "mean_reward":-0.041245
+    "win_rate":0.42327,
+    "draw_rate":0.08985,
+    "loss_rate":0.48688,
+    "mean_reward":-0.04118
   },
   {
     "agent":"monte_carlo",
-    "win_rate":0.42703,
-    "draw_rate":0.07855,
-    "loss_rate":0.49442,
-    "mean_reward":-0.04551
+    "win_rate":0.42728,
+    "draw_rate":0.07848,
+    "loss_rate":0.49424,
+    "mean_reward":-0.04506
   },
   {
     "agent":"reinforce",
-    "win_rate":0.42076,
-    "draw_rate":0.07099,
-    "loss_rate":0.50825,
-    "mean_reward":-0.065855
+    "win_rate":0.40523,
+    "draw_rate":0.05961,
+    "loss_rate":0.53516,
+    "mean_reward":-0.108565
   },
   {
     "agent":"actor_critic",
-    "win_rate":0.40217,
-    "draw_rate":0.08683,
-    "loss_rate":0.511,
-    "mean_reward":-0.0868
+    "win_rate":0.0,
+    "draw_rate":0.0,
+    "loss_rate":1.0,
+    "mean_reward":-1.0
   }
 ]

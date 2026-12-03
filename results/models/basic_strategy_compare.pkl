@@ -1,0 +1,1 @@
+{"agent": "basic_strategy", "type": "rule_based"}
